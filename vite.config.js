@@ -8,8 +8,9 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'http://localhost:3000',
+        target: 'https://gongo-server-164690127399.asia-south1.run.app',
         changeOrigin: true,
+        secure: true,
       },
     },
   },
